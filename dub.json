@@ -1,0 +1,9 @@
+{
+      "name": "lootillion",
+      "description": "Daily video game trivia game in the browser - rarer answers, better loot.",
+      "authors": ["Lootillion"],
+      "license": "MIT",
+      "targetType": "library",
+      "sourcePaths": ["src"],
+      "importPaths": ["src"]
+}
